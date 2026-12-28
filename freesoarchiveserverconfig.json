@@ -1,0 +1,15 @@
+[
+    {
+        "DisplayName": "1",
+        "Category": "1",
+        "Description": "1",
+        "Keywords": "1",
+        "FieldName": "",
+        "InputType": "text",
+        "IsFlagArgument": false,
+        "ParamFieldName": "",
+        "IncludeInCommandLine": true,
+        "DefaultValue": "",
+        "EnumValues": {}
+    }
+]
